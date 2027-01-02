@@ -10,4 +10,4 @@ Segments:
 
 `ips.txt`: all IPs in the 4 segments (1016), one per line.
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
